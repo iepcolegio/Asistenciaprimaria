@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123b70">
+  <title>Entrega de Unidades de Aprendizaje</title>
+  <style>
+    :root {
+      --azul: #123b70;
+      --azul2: #1d5da8;
+      --celeste: #eaf3ff;
+      --dorado: #e7ad35;
+      --texto: #1c2938;
+      --fondo: #f3f6fb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--texto);
+      background: linear-gradient(145deg, #edf4ff 0%, #f8fafc 55%, #fff8e9 100%);
+      min-height: 100vh;
+    }
+    header {
+      background: linear-gradient(120deg, #0c2c55, var(--azul2));
+      color: white; text-align: center; padding: 34px 18px 30px;
+      border-bottom: 5px solid var(--dorado);
+    }
+    .escudo {
+      width: 76px; height: 76px; border: 2px solid rgba(255,255,255,.8);
+      border-radius: 50%; display: grid; place-items: center; margin: 0 auto 14px;
+      font-size: 34px; background: rgba(255,255,255,.12);
+    }
+    header h1 { margin: 0; font-size: clamp(21px, 4vw, 32px); letter-spacing: .5px; }
+    header p { margin: 10px 0 0; color: #e4efff; font-size: 15px; }
+    main { width: min(960px, 92%); margin: 34px auto 50px; }
+    .intro { text-align: center; margin-bottom: 28px; }
+    .intro h2 { color: var(--azul); margin: 0 0 9px; font-size: clamp(21px, 3vw, 27px); }
+    .intro p { margin: 0; line-height: 1.6; color: #526174; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+    .card {
+      background: white; border-radius: 18px; padding: 27px;
+      box-shadow: 0 9px 28px rgba(22, 55, 91, .10);
+      border: 1px solid #e1e9f3; display: flex; flex-direction: column;
+    }
+    .icon {
+      width: 62px; height: 62px; border-radius: 16px; display: grid;
+      place-items: center; font-size: 31px; margin-bottom: 17px;
+      background: var(--celeste);
+    }
+    .card h3 { color: var(--azul); margin: 0 0 10px; font-size: 23px; }
+    .card p { color: #5b6878; line-height: 1.55; margin: 0 0 20px; flex: 1; }
+    .btn {
+      display: block; text-align: center; text-decoration: none; color: white;
+      background: var(--azul2); border-radius: 10px; padding: 14px 16px;
+      font-weight: bold; transition: .2s; border: 0; cursor: pointer; font-size: 15px;
+    }
+    .btn:hover { background: #0c2c55; transform: translateY(-1px); }
+    .note {
+      margin-top: 25px; background: #fff8e8; border-left: 5px solid var(--dorado);
+      padding: 17px 19px; border-radius: 10px; line-height: 1.6; color: #5b4a25;
+    }
+    .steps {
+      margin-top: 25px; background: white; border: 1px solid #e1e9f3;
+      border-radius: 15px; padding: 22px 25px; box-shadow: 0 5px 18px rgba(22,55,91,.05);
+    }
+    .steps h3 { margin: 0 0 13px; color: var(--azul); }
+    .steps ol { margin: 0; padding-left: 22px; line-height: 1.85; color: #526174; }
+    footer { text-align: center; padding: 20px; color: #718096; font-size: 13px; }
+    @media (max-width: 650px) {
+      header { padding: 27px 15px; }
+      .cards { grid-template-columns: 1fr; }
+      .card { padding: 23px; }
+      main { margin-top: 27px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="escudo" aria-hidden="true">📚</div>
+    <h1>IEP N.° 20125 “NUESTRA SEÑORA DEL ROSARIO”</h1>
+    <p>Plataforma para la entrega de Unidades de Aprendizaje</p>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>ENTREGA DE UNIDADES DE APRENDIZAJE</h2>
+      <p>Docente: seleccione el nivel educativo que le corresponde para ingresar a la carpeta compartida de Google Drive.</p>
+    </section>
+
+    <section class="cards" aria-label="Carpetas por nivel educativo">
+      <article class="card">
+        <div class="icon" aria-hidden="true">🧒</div>
+        <h3>Nivel Primaria</h3>
+        <p>Ingrese a la carpeta de Primaria para cargar y organizar sus unidades de aprendizaje.</p>
+        <a class="btn" href="https://drive.google.com/drive/folders/1emGpH-D62Vi0_1FqLvqmoly3HnpsLTME?usp=sharing" target="_blank" rel="noopener noreferrer">
+          INGRESAR A PRIMARIA ↗
+        </a>
+      </article>
+
+      <article class="card">
+        <div class="icon" aria-hidden="true">🎓</div>
+        <h3>Nivel Secundaria</h3>
+        <p>Ingrese a la carpeta de Secundaria para cargar y organizar sus unidades de aprendizaje.</p>
+        <a class="btn" href="https://drive.google.com/drive/folders/19jOmABBa762g8xdHEAU0xNSGf-1mGX_k?usp=sharing" target="_blank" rel="noopener noreferrer">
+          INGRESAR A SECUNDARIA ↗
+        </a>
+      </article>
+    </section>
+
+    <aside class="note">
+      <strong>Importante:</strong> Para poder subir archivos, el docente debe iniciar sesión con su cuenta de Google y contar con permiso de editor en la carpeta correspondiente. Si solo puede visualizarla, solicite acceso al administrador.
+    </aside>
+
+    <section class="steps">
+      <h3>¿Cómo subir su unidad de aprendizaje?</h3>
+      <ol>
+        <li>Seleccione el nivel educativo: Primaria o Secundaria.</li>
+        <li>Se abrirá la carpeta compartida de Google Drive en otra pestaña.</li>
+        <li>Para los de nivel primaria subir sus archivos en la carpeta deacuerdo al grado que pertenecen</li>
+        <li>Para los de nivel secundaria hacer clik en el boton nivel secundaria y subir sus archivos en una carpeta que tenga su nombre y el area </li>
+  
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 IEP N.° 20125 “Nuestra Señora del Rosario” · Dirección
+  </footer>
+</body>
+</html>
